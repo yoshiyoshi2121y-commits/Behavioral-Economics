@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "行動経済学"
+  sidebar:
+    style: "docked"
+    search: true
+    contents:
+      - text: "はじめに"
+        href: index.qmd
+      - text: "講義ノート"
+        contents:
+          - Basic.qmd
+
+format: 
+  html:
+    toc: true
+    number-sections: true
+    toc-location: right
+    toc-title: "目次"
+    toc-depth: 4
+
+editor: visual
+lang: ja
